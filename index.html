@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perpustakaan PyMaze</title>
+
+    <link href="./favicon.ico" rel="icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="#"
+        ><button class="button" data-text="Awesome">
+          <span class="actual-text">&nbsp;Perpustakaan&nbsp;</span>
+          <span aria-hidden="true" class="hover-text">&nbsp;PyMaze&nbsp;</span>
+        </button></a
+      >
+
+      <div class="navbar-nav">
+        <a href="#">Beranda</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#koleksi">Koleksi</a>
+        <a href="#contact">Kontak</a>
+      </div>
+
+      <div class="navbar-extra">
+        <a href="application/loginform.php">
+          <button class="btnlogin-popup">Login</button>
+          <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+        </a>
+      </div>
+    </nav>
+
+    <section class="hero" id="home">
+      <main class="content">
+        <h1>Mari Kita Membaca <span>Buku</span></h1>
+        <div>
+          <p>
+            <strong>
+              Perpustakaan adalah BENTENG DEMOKRASI yg paling universal, karena
+              mewakili jiwa, pemikiran, ilmu pengetahaun dan kebudayaan bangsa
+              indonesia seiak ribuan tahun silam untuk dipersembahkan bagi
+              GENERASI MUDA saat ini dan untuk eksistensi peradaban bangsa
+              indonesia untuk jutaan tahun yang akan datang Oleh karena itu kita
+              bertanggung jawab untuk menjaga, memelihara dan menjelaskan kepada
+              seluruh dunia bahwa Bangsa Indonesia adalah bangsa yang sangat
+              besar dengan PERADABAN TERBAIK DIDUNIA.
+            </strong>
+          </p>
+        </div>
+        <a href="#" class="cta">Baca Sekarang</a>
+      </main>
+    </section>
+
+    <section id="about" class="about">
+      <h2><span>Tentang</span> Kami</h2>
+
+      <div class="row">
+        <div class="about-img">
+          <img src="image/tentangkami.jpg" alt="Tentang Kami" />
+        </div>
+        <div class="content">
+          <h3>Kenapa memilih perpustakaan kami?</h3>
+          <p>
+            Perpustakaan PyMaze di dirikan pada tahun 1945 dengan pendiri ridho
+            alasan Perpustakaan PyMaze di bentuk agar warga indonesia rajin
+            membaca dan suka literasi dengan membaca buku yang mereka inginkan
+            atau mereka suka.
+          </p>
+          <p>
+            Perpustakaan kami juga menyediakan e-book jadi tidak hanya buku
+            fisik, dan juga tentunya sangat up to date
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="koleksi" class="koleksi">
+      <h2><span>Koleksi</span> Buku</h2>
+      <p>
+        Ini adalah beberapa contoh buku yang baru Terbit tentu nya kami sudah
+        menyediakan untuk kalian baca.
+      </p>
+      <div class="slider-image">
+        <div class="slider-img">
+          <img src="image/buku1.jpg" alt="1" />
+          <div class="details">
+            <h1>Pride</h1>
+            <h2>Pride</h2>
+            <p>Jen Austen</p>
+          </div>
+        </div>
+        <div class="slider-img">
+          <img src="image/buku2.jpg" alt="2" />
+          <div class="details">
+            <h1>Peter Rabbit</h1>
+            <h2>Peter Rabbit</h2>
+            <p>Beatrix Potter</p>
+          </div>
+        </div>
+        <div class="slider-img">
+          <img src="image/buku3.jpg" alt="3" />
+          <div class="details">
+            <h1>Love</h1>
+            <h2>Love</h2>
+            <p>Lang Leav</p>
+          </div>
+        </div>
+        <div class="slider-img">
+          <img src="image/buku4.jpg" alt="4" />
+          <div class="details">
+            <h1>Harry Potter</h1>
+            <h2>Harry Potter</h2>
+            <p>J.K Rowling</p>
+          </div>
+        </div>
+        <div class="slider-img">
+          <img src="image/buku5.jpg" alt="4" />
+          <div class="details">
+            <h1>The Idiot</h1>
+            <h2>The Idiot</h2>
+            <p>Elif</p>
+          </div>
+        </div>
+        <div class="slider-img">
+          <img src="image/buku6.jpg" alt="4" />
+          <div class="details">
+            <h1>Secret</h1>
+            <h2>Secret</h2>
+            <p>Donna</p>
+          </div>
+        </div>
+        <div class="slider-img">
+          <img src="image/buku7.jpg" alt="4" />
+          <div class="details">
+            <h1>StarBoard</h1>
+            <h2>StarBoard</h2>
+            <p>Amber</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2><span>Kontak</span> Kami</h2>
+      <p>Kalian bisa mengkontak kami dengan mengisi form di bawah ini yaa!</p>
+      <div class="row">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126904.29865106584!2d106.6259092729449!3d-6.295325953214225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69fab10419c095%3A0x8706481c2c4aafe4!2sSouth%20Tangerang%2C%20South%20Tangerang%20City%2C%20Banten!5e0!3m2!1sen!2sid!4v1699075055771!5m2!1sen!2sid"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          class="map"
+        ></iframe>
+        <form action="">
+          <div class="input-group">
+            <i data-feather="user"></i>
+            <input type="text" placeholder="nama" />
+          </div>
+          <div class="input-group">
+            <i data-feather="mail"></i>
+            <input type="text" placeholder="email" />
+          </div>
+          <div class="input-group">
+            <i data-feather="phone"></i>
+            <input type="text" placeholder="no HP" />
+          </div>
+          <button type="submit" class="btn">Kirim Pesan</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="socials">
+        <a href="#"><i data-feather="instagram"></i></a>
+        <a href="#"><i data-feather="twitter"></i></a>
+        <a href="#"><i data-feather="facebook"></i></a>
+      </div>
+      <div class="links">
+        <a href="#">Beranda</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#koleksi">Koleksi</a>
+        <a href="#contact">Kontak</a>
+      </div>
+      <div class="credit">
+        <p>Created by <a href="">Kelompok 3</a>. | &copy; 2023.</p>
+      </div>
+    </footer>
+
+    <script>
+      feather.replace();
+    </script>
+    <script src="script.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script>
+      $(document).ready(function () {
+        $(".slider-img").on("click", function () {
+          $(".slider-img").not(this).removeClass("active");
+          $(this).toggleClass("active");
+        });
+      });
+    </script>
+    <script src="https://unpkg.com/ionicons@4.5.10-0/dist/ionicons.js"></script>
+  </body>
+</html>
